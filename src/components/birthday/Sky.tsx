@@ -72,7 +72,7 @@ export function Sky() {
 
       <div className="mt-24 text-center">
         <p className="font-display text-4xl tracking-tighter text-ink md:text-6xl">
-          Happy birthday, <em className="text-rose-deep">Bhumie.</em>
+          Happy birthday, <em className="text-rose-deep">Bhumi.</em>
         </p>
         <a href="#top" className="mt-8 inline-block eyebrow text-rose-deep transition-colors hover:text-ink">
           Read it all again
